@@ -1,0 +1,27 @@
+{
+  "name": "com.longjian.vrc-avatar-fx",
+  "displayName": "Longjian VRC Avatar FX Toolkit",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "Open-source Unity 2022.3 Built-in Render Pipeline (BiRP) Editor toolkit & custom HLSL shaders for VRChat SDK3 Avatars: procedural armor-assembly blendshapes, camera-plane morpher dial pivot, native lilToon 3D frost creep, Shuriken cryo VFX, VR Cyclopean stereo cinema overlay, and VRChat far-range spatial audio setup.",
+  "keywords": [
+    "vrchat",
+    "avatar",
+    "unity",
+    "shaders",
+    "liltoon",
+    "shuriken",
+    "vfx",
+    "vr-stereo",
+    "editor-tools"
+  ],
+  "license": "MIT",
+  "licensesUrl": "https://opensource.org/licenses/MIT",
+  "author": {
+    "name": "longjian-vrc-avatar-fx Contributors"
+  },
+  "vpmDependencies": {
+    "com.vrchat.avatars": ">=3.5.0",
+    "jp.lilxyzw.liltoon": ">=1.7.0"
+  }
+}

@@ -1,0 +1,69 @@
+# Unity & VRChat caches / generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+Recordings/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+
+# Distribution archives (rebuilt locally or attached to GitHub Releases)
+dist/
+*.zip
+*.unitypackage
+
+# Third-party proprietary media / models (NEVER commit copyrighted assets)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.mp3
+*.wav
+*.ogg
+*.fbx
+*.blend
+*.psd
+*.clip
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & local machine configs
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*secret*
+*credentials*
+
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini

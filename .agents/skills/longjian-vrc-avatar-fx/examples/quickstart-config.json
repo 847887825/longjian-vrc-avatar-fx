@@ -1,0 +1,27 @@
+{
+  "avatarRootName": "",
+  "systemRootName": "Longjian_ArmorSystem",
+  "baseDir": "Assets/longjian/Converted",
+  "audio": {
+    "henshinClip": "Assets/longjian/Converted/Audio/Longjian_Henshin_30s.ogg",
+    "hanyingjueClip": "Assets/longjian/Converted/Audio/Longjian_Hanyingjue_37s.ogg",
+    "spatialAudio": {
+      "rolloffMode": "Linear",
+      "minDistanceMeters": 22.0,
+      "maxDistanceMeters": 40.0,
+      "vrcGainDb": 10.0,
+      "vrcNearMeters": 22.0,
+      "vrcFarMeters": 40.0,
+      "vrcVolumetricRadiusMeters": 8.0,
+      "useAudioSourceVolumeCurve": true
+    }
+  },
+  "vrOverlay": {
+    "videoAspect": 1.7778,
+    "desktopWindowScale": 1.01,
+    "vrWindowScale": 0.9,
+    "vrConvergenceDepthMeters": 3.0,
+    "maxViewerDistanceMeters": 12.0,
+    "edgeFadeMeters": 2.0
+  }
+}

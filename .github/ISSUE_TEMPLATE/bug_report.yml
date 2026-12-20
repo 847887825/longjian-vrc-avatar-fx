@@ -1,0 +1,36 @@
+name: Bug Report
+description: 报告脚本报错、Shader 渲染异常或 VR 重影/动画问题
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 清晰描述遇到的异常现象（例如 VR 重影、动画未复位、Unity 编译错误等）。
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 运行环境
+      description: 请填写 Unity 版本、VRChat SDK 版本、lilToon 版本与运行模式（Desktop / PCVR / 头显型号）。
+      placeholder: "Unity 2022.3.22f1 / VRCSDK Avatars 3.10.1 / lilToon 2.3.2 / PCVR Quest 3"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开场景并运行菜单 `Longjian/...`
+        2. 触发对应动画 / 进入 VRChat 测试
+        3. 观察到的现象...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 控制台日志或报告输出
+      description: 请注意打码个人路径与账号信息，切勿上传商业版权模型或音视频附件。
+      render: text

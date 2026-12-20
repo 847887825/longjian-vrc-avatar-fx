@@ -1,0 +1,28 @@
+name: Feature Request
+description: 提议新的 BiRP 特效模块、Shader 改进或 Skill 流程增强
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 需求概述
+      description: 描述你希望新增的功能以及它解决的 VRChat Avatar 制作痛点。
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 所属模块
+      options:
+        - Unity Editor 自动化脚本
+        - BiRP / VR HLSL Shader
+        - Antigravity Skill 工作流与文档
+        - CI / 校验测试
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: VRChat 兼容性说明
+      description: 是否兼容 Built-in Render Pipeline + Shuriken + Write Defaults OFF + PCVR？
